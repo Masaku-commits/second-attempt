@@ -1,0 +1,37 @@
+vision2027/
+├── .github/workflows/build-apk.yml
+├── .gitignore
+├── README.md
+├── settings.gradle.kts
+├── build.gradle.kts
+├── gradle.properties
+├── gradle/libs.versions.toml
+└── app/
+    ├── build.gradle.kts
+    ├── proguard-rules.pro
+    └── src/main/
+        ├── AndroidManifest.xml
+        ├── res/drawable/ic_launcher.xml
+        ├── res/values/strings.xml
+        ├── res/values/themes.xml
+        └── java/com/vision2027/app/
+            ├── Vision2027App.kt
+            ├── MainActivity.kt
+            ├── di/AppModule.kt
+            ├── data/Entities.kt
+            ├── data/Daos.kt
+            ├── data/AppDatabase.kt
+            ├── data/Seed.kt
+            ├── data/OnboardingStore.kt
+            ├── data/LedgerRepository.kt
+            └── ui/
+                ├── theme/Theme.kt
+                ├── Helpers.kt
+                ├── MainViewModel.kt
+                ├── MainScreen.kt
+                ├── OnboardingScreen.kt
+                ├── TodayScreen.kt
+                ├── VisionScreen.kt
+                ├── MoneyScreen.kt
+                ├── CalendarScreen.kt
+                └── LifeScreen.kt
